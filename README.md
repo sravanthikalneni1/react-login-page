@@ -1,4 +1,5 @@
 <<<<<<< HEAD
+<<<<<<< HEAD
 # Getting Started with Create React App
 
 This project was bootstrapped with [Create React App](https://github.com/facebook/create-react-app).
@@ -72,3 +73,6 @@ This section has moved here: [https://facebook.github.io/create-react-app/docs/t
 =======
 # reactlogin
 >>>>>>> ec70adbd4976f17205769f8539ad45d8fcb3a520
+=======
+# react-login-page
+>>>>>>> e2a59ad85a24e9019901c48f015c459bc7c57651
